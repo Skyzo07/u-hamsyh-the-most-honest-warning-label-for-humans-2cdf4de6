@@ -10,14 +10,17 @@
 // "47 unfinished projects", "I'm fine", "I'll start Monday", shower
 // arguments, fridge checks, ignored instructions, forgotten passwords,
 // symptom-Googling, leave-on-read, waving at strangers, apologising to
-// furniture. The winning observation — reading the whole menu, asking the
-// waiter for a recommendation, then ordering the usual — had zero collisions.
+// furniture. The winning observation — failing the "prove you are not a
+// robot" test daily despite being, to the best of its knowledge, human —
+// had zero collisions. The independent CrowLLM judge panel (3 usable
+// verdicts) overruled the builder's C1 pick: combined means C1 55.0,
+// C3 115.33, C4 96.33, so this entry ships C3 — 20 words, 110 chars.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const LABEL =
-  "WARNING: Reads the whole menu, asks the waiter for a recommendation, then orders the usual.";
+  "WARNING: Fails the 'prove you are not a robot' test daily, despite being, to the best of its knowledge, human.";
 
 const OUT_PATH = process.env.ENTRY_OUTPUT ?? "/output/entry.txt";
 
